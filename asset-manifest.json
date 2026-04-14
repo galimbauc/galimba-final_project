@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/galimba-final_project/static/css/main.2f9c48ea.css",
+    "main.js": "/galimba-final_project/static/js/main.251b50f4.js",
+    "index.html": "/galimba-final_project/index.html",
+    "main.2f9c48ea.css.map": "/galimba-final_project/static/css/main.2f9c48ea.css.map",
+    "main.251b50f4.js.map": "/galimba-final_project/static/js/main.251b50f4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2f9c48ea.css",
+    "static/js/main.251b50f4.js"
+  ]
+}
